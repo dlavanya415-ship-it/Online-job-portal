@@ -1,0 +1,6 @@
+{
+  "name": "HireFlow",
+  "description": "Online job portal connecting job seekers with verified employers through transparent compensation, smart filtering, and streamlined applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
